@@ -26,18 +26,3 @@ Depois, abra **http://localhost:8080** no navegador. Os gráficos usam o Chart.j
 
 Para ver o banco: abra `sensores.db` no DB Browser for SQLite ou rode
 `sqlite3 sensores.db "SELECT * FROM leituras ORDER BY id DESC LIMIT 10;"`
-
-## Roteiro sugerido para o vídeo
-
-1. **Arquitetura:** mostrar o diagrama acima. São três partes independentes que conversam por HTTP.
-2. **Código:**
-   - `simulador.py`: a lista `SENSORES`, a montagem do JSON, o `requests.post`, o `try/except` de falha e o Ctrl+C.
-   - `api.py`: o `CREATE TABLE`, a rota POST com a checagem dos campos e o `INSERT`, e a rota GET.
-   - `dashboard.html`: o `fetch` e as três partes (cartões, gráficos e tabela), atualizadas pelo `setInterval`.
-3. **Demonstração:**
-   - Subir a API, abrir o dashboard (vazio), iniciar o simulador.
-   - Mostrar os `[ENVIADO] ... 201` nos terminais e o dashboard se atualizando.
-   - Abrir o `sensores.db` para mostrar os dados gravados.
-4. **Extra:**
-   - Parar a API: o simulador mostra `[FALHA]`.
-   - Subir de novo: os envios voltam, e os dados antigos continuam no banco.
