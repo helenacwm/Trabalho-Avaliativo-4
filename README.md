@@ -1,9 +1,9 @@
 # Sistema IoT: simulador, API REST e dashboard
 
 ```
-simulador.py  --POST JSON-->  api.py (porta 8080)  -->  sensores.db (SQLite)
+simulador.py  -> POST JSON ->  api.py (porta 8080) ->  sensores.db (SQLite)
                                     |
-dashboard.html  <--GET JSON---------+
+dashboard.html  <- GET JSON <------ +
 ```
 
 | Arquivo | O que faz |
